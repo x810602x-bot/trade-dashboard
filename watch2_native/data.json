@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "strategy_version": "watch2-fixed10-v2",
-  "date": "2026-12-01",
-  "generated_at": "2026-12-02T11:48:42.501641+08:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T19:53:43.111698+08:00",
   "stale_after": "2026-12-03T08:00:00+08:00",
   "start": "2008-03-10",
   "selection_date": "2026-11-10",
   "performance": {
-    "cagr": 0.32661083365529153,
-    "sharpe": 1.2083432329475123,
+    "cagr": 0.3262174771495501,
+    "sharpe": 1.20712842757201,
     "max_drawdown": -0.35483977927754684,
     "win_rate": 0.5087281795511222,
     "closed_trades": 1605,
@@ -37,7 +37,7 @@
     "2023": 0.47613071272618956,
     "2024": 0.9305812869338517,
     "2025": 0.7192215279783949,
-    "2026": 0.02550601735202851
+    "2026": 0.02061518251471739
   },
   "monthly_returns": {
     "2008-01": 0.0,
@@ -267,7 +267,7 @@
     "2026-09": 0.005460900590259943,
     "2026-10": -0.12711966514912132,
     "2026-11": -0.08355478820503526,
-    "2026-12": 0.036701614067835786
+    "2026-12": 0.031757385283033734
   },
   "holdings": [
     {
@@ -277,11 +277,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": -0.20088101503759404,
+      "return": -0.2635078947368421,
       "position": 0.1,
       "trade_price@entry_date": 19.95,
-      "trade_price@exit_date": 14.65,
-      "close": 15.95
+      "trade_price@exit_date": 15.75,
+      "close": 14.7
     },
     {
       "stock_id": "2412",
@@ -290,11 +290,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": 0.01832484326018813,
+      "return": 0.008924921630093952,
       "position": 0.1,
       "trade_price@entry_date": 159.5,
-      "trade_price@exit_date": 166.0,
-      "close": 162.5
+      "trade_price@exit_date": 162.5,
+      "close": 161.0
     },
     {
       "stock_id": "2468",
@@ -303,11 +303,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": 0.07978988636363615,
+      "return": 0.04344352272727248,
       "position": 0.1,
       "trade_price@entry_date": 66.0,
-      "trade_price@exit_date": 68.0,
-      "close": 71.3
+      "trade_price@exit_date": 72.0,
+      "close": 68.9
     },
     {
       "stock_id": "6112",
@@ -316,11 +316,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": -0.12608375668449212,
+      "return": -0.1394463903743317,
       "position": 0.1,
       "trade_price@entry_date": 56.1,
-      "trade_price@exit_date": 45.5,
-      "close": 49.05
+      "trade_price@exit_date": 50.5,
+      "close": 48.3
     },
     {
       "stock_id": "6782",
@@ -329,11 +329,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": 0.10420498310810777,
+      "return": 0.06706047297297268,
       "position": 0.1,
       "trade_price@entry_date": 296.0,
-      "trade_price@exit_date": 311.5,
-      "close": 327.0
+      "trade_price@exit_date": 324.0,
+      "close": 316.0
     },
     {
       "stock_id": "6870",
@@ -342,11 +342,11 @@
       "exit_date": null,
       "entry_sig_date": "2026-11-10T00:00:00",
       "exit_sig_date": null,
-      "return": 0.11598434650455913,
+      "return": 0.22738024316109406,
       "position": 0.1,
       "trade_price@entry_date": 493.5,
-      "trade_price@exit_date": 552.0,
-      "close": 551.0
+      "trade_price@exit_date": 578.0,
+      "close": 606.0
     }
   ],
   "pending": [],
@@ -362,7 +362,7 @@
       "position": 0.1,
       "trade_price@entry_date": 296.5,
       "trade_price@exit_date": 296.0,
-      "close": 267.0
+      "close": 254.0
     },
     {
       "stock_id": "1815",
@@ -375,7 +375,7 @@
       "position": 0.1,
       "trade_price@entry_date": 130.0,
       "trade_price@exit_date": 133.0,
-      "close": 124.5
+      "close": 120.5
     },
     {
       "stock_id": "2607",
@@ -388,7 +388,7 @@
       "position": 0.1,
       "trade_price@entry_date": 57.7,
       "trade_price@exit_date": 58.5,
-      "close": 55.1
+      "close": 55.3
     },
     {
       "stock_id": "3016",
@@ -401,7 +401,7 @@
       "position": 0.1,
       "trade_price@entry_date": 175.0,
       "trade_price@exit_date": 122.5,
-      "close": 99.0
+      "close": 95.2
     },
     {
       "stock_id": "3044",
@@ -414,7 +414,7 @@
       "position": 0.1,
       "trade_price@entry_date": 568.0,
       "trade_price@exit_date": 520.0,
-      "close": 528.0
+      "close": 522.0
     },
     {
       "stock_id": "3564",
@@ -427,7 +427,7 @@
       "position": 0.1,
       "trade_price@entry_date": 70.9,
       "trade_price@exit_date": 51.5,
-      "close": 46.85
+      "close": 45.3
     },
     {
       "stock_id": "6505",
@@ -440,7 +440,7 @@
       "position": 0.1,
       "trade_price@entry_date": 106.5,
       "trade_price@exit_date": 89.5,
-      "close": 90.0
+      "close": 85.7
     },
     {
       "stock_id": "6672",
@@ -453,7 +453,7 @@
       "position": 0.1,
       "trade_price@entry_date": 560.0,
       "trade_price@exit_date": 512.0,
-      "close": 430.0
+      "close": 423.0
     },
     {
       "stock_id": "6811",
@@ -466,7 +466,7 @@
       "position": 0.1,
       "trade_price@entry_date": 277.0,
       "trade_price@exit_date": 236.0,
-      "close": 242.0
+      "close": 235.0
     },
     {
       "stock_id": "6834",
@@ -479,7 +479,7 @@
       "position": 0.1,
       "trade_price@entry_date": 149.0,
       "trade_price@exit_date": 99.5,
-      "close": 96.8
+      "close": 95.1
     }
   ],
   "latest_selection": {
@@ -498,27 +498,27 @@
   },
   "allocation_prices": {
     "1416": {
-      "close": 15.95,
+      "close": 14.7,
       "name": ""
     },
     "2412": {
-      "close": 162.5,
+      "close": 161.0,
       "name": ""
     },
     "2468": {
-      "close": 71.3,
+      "close": 68.9,
       "name": ""
     },
     "6112": {
-      "close": 49.05,
+      "close": 48.3,
       "name": ""
     },
     "6782": {
-      "close": 327.0,
+      "close": 316.0,
       "name": ""
     },
     "6870": {
-      "close": 551.0,
+      "close": 606.0,
       "name": ""
     }
   },

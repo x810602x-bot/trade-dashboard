@@ -2,8 +2,8 @@
   "schema_version": 1,
   "strategy_version": "2026-reinvest-v3",
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T19:53:46.434841+08:00",
-  "stale_after": "2026-12-03T08:00:00+08:00",
+  "generated_at": "2026-12-02T21:40:04.671333+08:00",
+  "stale_after": "2026-12-04T08:00:00+08:00",
   "start": "2008-03-10",
   "selection_date": "2026-11-10",
   "performance": {
